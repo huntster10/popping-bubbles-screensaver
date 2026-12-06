@@ -1,0 +1,4 @@
+src/shader_src.h
+src/res.o
+src/PoppingBubbles.scr
+*.exe

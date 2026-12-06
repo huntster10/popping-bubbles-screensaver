@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Popping Bubbles Screensaver</title>
+<meta name="description" content="A free Windows screensaver: glass bubbles drift on a black screen, and when two bump into each other, they may pop.">
+<meta property="og:title" content="Popping Bubbles Screensaver">
+<meta property="og:description" content="Glass bubbles on a black screen that pop when they bump. Free for Windows 10 and 11.">
+<meta property="og:image" content="https://huntster10.github.io/popping-bubbles-screensaver/social.png">
+<link rel="icon" href="favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--ink:#e9eef5;--dim:#9aa6b5;--line:#1d232b;--accent:#5fd3ff;--accent2:#ff6fd8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Nunito,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,18px)}
+header{padding:56px 0 28px}
+h1{font-size:clamp(34px,5vw,56px);line-height:1.05;margin:0 0 14px;font-weight:800;letter-spacing:-.01em}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(18px,2.2vw,21px);color:var(--dim);max-width:640px;margin:0 0 26px}
+.btn{display:inline-block;background:linear-gradient(90deg,#3fb6ff,#c25cff);color:#fff;text-decoration:none;font-weight:800;padding:14px 26px;border-radius:999px;font-size:18px;box-shadow:0 0 28px rgba(95,211,255,.25)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{color:var(--dim);font-size:14px;margin-top:10px}
+.shot{margin:34px 0 10px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.shot img{display:block;width:100%;height:auto}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:30px;align-items:start}
+ol{padding-left:1.3em;margin:0}
+ol li{margin:0 0 10px}
+ul.feat{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ul.feat li{padding-left:26px;position:relative}
+ul.feat li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;border-radius:50%;border:2px solid var(--accent);box-shadow:inset -3px -3px 0 rgba(255,111,216,.6)}
+.settings img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:16px}
+td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{color:var(--dim);padding-right:16px;white-space:nowrap}
+td:last-child{text-align:right;font-weight:700}
+.note{background:#0b1016;border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--dim);font-size:15px;margin-top:18px}
+footer{padding:30px 0 50px;color:var(--dim);font-size:14px;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Popping <span>Bubbles</span></h1>
+    <p class="lead">A free Windows screensaver inspired by the classic Bubbles. Glass bubbles drift across a black screen, and when two of them bump into each other, they may pop.</p>
+    <a class="btn" href="Popping-Bubbles-2-Screensaver.zip" download>Download for Windows</a>
+    <p class="small">Windows 10 and 11 (64-bit) · about 250 KB · free</p>
+    <div class="shot"><img src="screenshot.png" width="1920" height="1080" alt="Colorful glass bubbles on a black screen, with one bubble popping into a ring of droplets"></div>
+  </header>
+
+  <section>
+    <div class="grid">
+      <div>
+        <h2>Install in a minute</h2>
+        <ol>
+          <li>Unzip the download and put <b>PoppingBubbles.scr</b> in a folder you'll keep, like Documents\Screensavers.</li>
+          <li>Right-click <b>PoppingBubbles.scr</b> and choose <b>Install</b>. On Windows 11, click <b>Show more options</b> first.</li>
+          <li>Click <b>Settings…</b> to pick bubble count, size, colors and popping rate.</li>
+          <li>Set the <b>Wait</b> time and click <b>OK</b>.</li>
+        </ol>
+        <p class="note">The file isn't code-signed, so Windows may warn you the first time you run it.</p>
+      </div>
+      <div>
+        <h2>What it does</h2>
+        <ul class="feat">
+          <li>Starts on a blank screen; bubbles grow from a tiny dot, one at a time.</li>
+          <li>Clear glass middles with a slowly swirling colored edge and a bright reflection.</li>
+          <li>Bubbles bounce and squish, and pop with a flash, torn skin and droplets.</li>
+          <li>Each monitor gets its own bubbles.</li>
+          <li>Optional little pop sound.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="grid settings">
+      <div>
+        <h2>Make it yours</h2>
+        <p>Choose how many bubbles, whether they're all the same size or varied along a bell curve around an average size, each bubble in its own color or a rainbow film, and how likely a bump is to pop. Set the popping rate to 0% for the classic bounce-only look.</p>
+      </div>
+      <img src="settings.png" width="726" height="766" alt="The Popping Bubbles Settings window with sliders for bubble count, size, size variety and popping rate">
+    </div>
+  </section>
+
+  <section>
+    <div class="grid">
+      <div>
+        <h2>Light on your computer</h2>
+        <p>Everything is drawn by the graphics card, and the program sleeps until your monitor is ready for the next frame. It runs at your screen's full refresh rate while barely touching the processor.</p>
+      </div>
+      <table aria-label="Measured on a 4K 60 Hz monitor with a mid-range graphics card">
+        <tr><td>Frame rate (4K, 60 Hz)</td><td>59.3 fps</td></tr>
+        <tr><td>Processor use</td><td>about 0.2%</td></tr>
+        <tr><td>Graphics card time</td><td>1.4 ms per frame</td></tr>
+        <tr><td>Memory</td><td>about 48 MB</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    Free and open source under the GPL-3.0 license. Source code and build steps: <a href="https://github.com/huntster10/popping-bubbles-screensaver">github.com/huntster10/popping-bubbles-screensaver</a><br>
+    Not affiliated with or endorsed by Microsoft. "Windows" is a trademark of Microsoft Corporation.
+  </footer>
+</div>
+</body>
+</html>
