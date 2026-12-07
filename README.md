@@ -14,11 +14,19 @@ Works on Windows 10 and 11 (64-bit), on one or several monitors.
 
 ## Install
 
-1. Unzip the download and put `PoppingBubbles.scr` in a folder you'll keep, for example `Documents\Screensavers`.
-2. Right-click `PoppingBubbles.scr` and choose **Install**. (On Windows 11 you may need **Show more options** first.)
-3. In the Screen Saver Settings box, click **Settings…** to pick your options, set the **Wait** time, and click **OK**.
+1. Unzip the download.
+2. Copy `PoppingBubbles.scr` into **`C:\Windows\System32`**:
+   - Click `PoppingBubbles.scr` once and press **Ctrl + C**.
+   - In File Explorer's address bar, type `C:\Windows\System32`, press **Enter**, then press **Ctrl + V**.
+   - Windows asks for administrator permission; click **Continue**.
+3. Click **Start**, type **screen saver**, and choose **Change screen saver**.
+4. Pick **Popping Bubbles** from the list, click **Settings…** to choose your options, set the **Wait** time, and click **OK**.
 
-The file isn't code-signed, so Windows SmartScreen or Windows Security may warn you the first time.
+**Why System32?** The Screen Saver Settings list only shows screensavers stored in `C:\Windows\System32`, plus whichever one is currently selected. If you use right-click → **Install** from another folder instead, it works, but it disappears from the list as soon as you pick a different screensaver.
+
+To update later, copy the new `PoppingBubbles.scr` into `C:\Windows\System32` again and choose to replace the file. Your settings are kept.
+
+The file isn't code-signed, so Windows SmartScreen, Windows Security or other security software may warn you the first time. Allow it only if you're happy to.
 
 ## Settings
 
